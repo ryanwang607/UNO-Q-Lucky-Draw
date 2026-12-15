@@ -1,0 +1,5 @@
+name: UNO Q Lucky Draw
+description: A browser-based random draw app with browser animation, UNO Q LED-matrix animation, winner history, and no-repeat mode.
+icon: 🎲
+bricks:
+  - arduino:web_ui
